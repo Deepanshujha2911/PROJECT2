@@ -55,7 +55,7 @@ Where μ = mean salary and σ = standard deviation. Anything outside this range 
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Deepanshujha2911/PROJECT2.git
+git clone https://github.com/Deepanshujha2911/Salary-Data-Cleaner.git
 cd PROJECT2
 
 # 2. Install dependencies
